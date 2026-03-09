@@ -1,0 +1,23 @@
+{
+  "name": "brew-log",
+  "version": "1.0.0",
+  "description": "A CLI homebrew fermentation tracker",
+  "main": "dist/index.js",
+  "bin": {
+    "brew-log": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["cli", "brew", "fermentation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
